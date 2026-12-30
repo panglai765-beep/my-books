@@ -275,8 +275,7 @@ class _BookDetailScreenState extends State<BookDetailScreen>
         child: Padding(
           padding: EdgeInsets.all(24),
           child: Text(
-            'ဒီစာအုပ်ထဲမှ စာသား မမှတ်ရသေးပါ။
-အောက်ဘက်ရှိ "စာသားမှတ်မည်" ခလုတ်ကိုနှိပ်ပြီး မှတ်ထားနိုင်ပါသည်။',
+                        'ဒီစာအုပ်ထဲမှ စာသား မမှတ်ရသေးပါ။\nအောက်ဘက်ရှိ "စာသားမှတ်မည်" ခလုတ်ကိုနှိပ်ပြီး မှတ်ထားနိုင်ပါသည်။',
             textAlign: TextAlign.center,
             style: TextStyle(color: Colors.black54),
           ),
